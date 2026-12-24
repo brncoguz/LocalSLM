@@ -96,7 +96,7 @@ cheapest path to the project's strongest finding.
 - [x] MIT license, README badges, 9 repo topics, homepage URL
 - [x] Dependabot (pip, npm, actions) + CodeQL (python, js)
 - [x] Static demo on GitHub Pages, fixture captured via `make demo-data`
-- [x] Nightly macOS integration tests against a real Ollama — correctness only
+- [x] Monthly macOS integration tests against a real Ollama — correctness only
 - [ ] Publish the phase-5 technical report to Pages alongside the demo
 - [ ] Refresh `ui/src/fixtures/demo.json` whenever notable new runs land
 
